@@ -58,7 +58,7 @@ tower = "0.5.3"
 tower-http = { version = "0.7.0", features = ["trace"] }
 tracing = "0.1.41"
 tracing-subscriber = { version = "0.3.20", features = ["chrono", "env-filter"] }
-url = "2.5.7"
+url = "2.5.9"
 
 [build-dependencies]
 lelwel = "0.9.1"
